@@ -5,6 +5,7 @@ Version 7 of the Stripe PHP library contains a large number of changes. This gui
   - [Old PHP versions](#old-php-versions)
   - [Removed classes](#removed-classes)
   - [Removed methods](#removed-methods)
+  - [Changes to exceptions](#changes-to-exceptions)
 
 ## Breaking changes
 
@@ -41,3 +42,32 @@ The library no longer supports PHP 5.4 and 5.5. The minimum required version is 
 | `Source.delete()` | [`Source.detach()`](https://stripe.com/docs/api/sources/detach?lang=php) | - |
 | `Transfer.reverse()` | [`Transfer::createReversal()`](https://stripe.com/docs/api/transfer_reversals/create?lang=php) | - |
 | `UsageRecord::create()` | [`SubscriptionItem::createUsageRecord()`](https://stripe.com/docs/api/usage_records/create?lang=php) | - |
+
+### Changes to exceptions
+
+All exception classes have been renamed:
+
+| Old name | New name | Notes |
+|---|---|---|
+| `Error\Api` | `Exception\UnknownApiErrorException` | - |
+| `Error\ApiConnection` | `Exception\ApiConnectionException` | - |
+| `Error\Authentication` | `Exception\AuthenticationException` | - |
+| `Error\Base` | `Exception\ApiErrorException` | (see below) |
+| `Error\Card` | `Exception\CardException` | - |
+| `Error\Idempotency` | `Exception\IdempotencyException` | - |
+| `Error\InvalidRequest` | `Exception\InvalidRequestException` | - |
+| `Error\Permission` | `Exception\PermissionException` | - |
+| `Error\RateLimit` | `Exception\RateLimitException` | - |
+| `Error\SignatureVerification` | `Exception\SignatureVerificationException` | (see below) |
+| `Error\OAuth\InvalidClient` | `Exception\OAuth\InvalidClientException` | - |
+| `Error\OAuth\InvalidGrant` | `Exception\OAuth\InvalidGrantException` | - |
+| `Error\OAuth\InvalidRequest` | `Exception\OAuth\InvalidRequestException` | - |
+| `Error\OAuth\InvalidScope` | `Exception\OAuth\InvalidScopeException` | - |
+| `Error\OAuth\OAuthBase` | `Exception\OAuth\OAuthErrorException` | (see below) |
+| `Error\OAuth\UnsupportedGrantType` | `Exception\OAuth\UnsupportedGrantTypeException` | - |
+| `Error\OAuth\UnsupportedResponseType` | `Exception\OAuth\UnsupportedResponseTypeException` | - |
+
+Other notable changes:
+- all exceptions thrown by the Stripe PHP library now implement the `Exception\ExceptionInterface` interface
+- the exception classes no longer override the default exception constructor method. If you want to construct exceptions manually (for test purposes), you can use the `::factory()` static methods.
+- 
