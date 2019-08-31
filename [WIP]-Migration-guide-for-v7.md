@@ -70,4 +70,5 @@ All exception classes have been renamed:
 Other notable changes:
 - all exceptions thrown by the Stripe PHP library now implement the `Exception\ExceptionInterface` interface
 - the exception classes no longer override the default exception constructor method. If you want to construct exceptions manually (for test purposes), you can use the `::factory()` static methods.
-- 
+- `Exception\SignatureVerificationException` no longer derives from `Exception\ApiErrorException`
+- the `OAuthBase.getErrorCode()` method is renamed to `OAuthErrorException.getStripeCode()`
