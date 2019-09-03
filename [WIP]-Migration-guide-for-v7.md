@@ -27,7 +27,7 @@ The library no longer supports PHP 5.4 and 5.5. The minimum required version is 
 | `*.__toArray()` | `*.toArray()` | The method no longer takes any parameters, it will always convert recursively |
 | `*.__toJson()` | `*.toJson()` | - |
 | `ApplicationFee.refund()` | [`ApplicationFee::createRefund()`](https://stripe.com/docs/api/fee_refunds/create?lang=php) | - |
-| `Charge.close_dispute()` | [`Dispute::close()`](https://stripe.com/docs/api/disputes/close?lang=php) | ID:  [`$charge->dispute`](https://stripe.com/docs/api/charges/object?lang=php#charge_object-dispute) |
+| `Charge.closeDispute()` | [`Dispute::close()`](https://stripe.com/docs/api/disputes/close?lang=php) | ID:  [`$charge->dispute`](https://stripe.com/docs/api/charges/object?lang=php#charge_object-dispute) |
 | `Charge.markAsFraudulent()` | [`Charge::update()`](https://stripe.com/docs/api/charges/update?lang=php) | Parameters: `["fraud_details" => ["user_report" => "fraudulent"]]` |
 | `Charge.markAsSafe()` | [`Charge::update()`](https://stripe.com/docs/api/charges/update?lang=php) | Parameters: `["fraud_details" => ["user_report" => "safe"]]` |
 | `Charge.refund()` | [`Refund::create()`](https://stripe.com/docs/api/refunds/create?lang=php) | - |
