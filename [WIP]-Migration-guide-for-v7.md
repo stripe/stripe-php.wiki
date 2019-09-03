@@ -32,7 +32,7 @@ The library no longer supports PHP 5.4 and 5.5. The minimum required version is 
 | `Charge.markAsSafe()` | [`Charge::update()`](https://stripe.com/docs/api/charges/update?lang=php) | Parameters: `["fraud_details" => ["user_report" => "safe"]]` |
 | `Charge.refund()` | [`Refund::create()`](https://stripe.com/docs/api/refunds/create?lang=php) | - |
 | `Charge.updateDispute()` | [`Dispute.update()`](https://stripe.com/docs/api/disputes/update?lang=php) | ID:  [`$charge->dispute`](https://stripe.com/docs/api/charges/object?lang=php#charge_object-dispute) |
-| `Customer.addInvoiceItem()` | [`InvoiceItem::create()`](https://stripe.com/docs/api/invoiceitems/create?lang=php) | Parameters: `["customer": $customer->id, ...]` |
+| `Customer.addInvoiceItem()` | [`InvoiceItem::create()`](https://stripe.com/docs/api/invoiceitems/create?lang=php) | Parameters: `["customer" => $customer->id, ...]` |
 | `Customer.cancelSubscription()` | [`Subscription::cancel()`](https://stripe.com/docs/api/subscriptions/cancel?lang=php) | ID: [`$customer->subscriptions->data[0]->id`](https://stripe.com/docs/api/customers/object?lang=php#customer_object-subscriptions-data) |
 | `Customer.charges()` | [`Charge::all()`](https://stripe.com/docs/api/charges/list?lang=php) | Parameters: `["customer" => $customer->id, ...]` |
 | `Customer.invoiceItems()` | [`InvoiceItem::all()`](https://stripe.com/docs/api/invoiceitems/list?lang=php) | Parameters: `["customer" => $customer->id, ...]` |
