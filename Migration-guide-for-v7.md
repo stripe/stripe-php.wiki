@@ -9,7 +9,7 @@ Version 7 of the Stripe PHP library contains a large number of changes. This gui
 
 ## Breaking changes
 
-### Old Ruby versions
+### Old PHP versions
 
 The library no longer supports PHP 5.4 and 5.5. The minimum required version is now PHP 5.6.
 
