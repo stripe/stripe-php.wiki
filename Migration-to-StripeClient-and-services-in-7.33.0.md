@@ -1,5 +1,11 @@
 Starting with 7.33.0 of the library, we released a new `StripeClient` class which lets you interact with the API without using static methods or having to retrieve a resource before deleting it for example.
 
+#### Table of Contents  
+- [Legacy approach](#legacy-approach)
+- [Client and services](#client-and-services)
+
+## Legacy approach
+
 In the past, your code would look like this
 
 ```php
@@ -37,6 +43,9 @@ $checkoutSession = \Stripe\Checkout\Session::create([
   ],
 ]);
 ```
+
+
+## Client and Services
 
 Instead, with the new client/services infrastructure, you can do this:
 
