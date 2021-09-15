@@ -89,7 +89,7 @@ $checkoutSession = $stripe->checkout->sessions->create([
 
 // Retrieve a Checkout Session and expand line_items
 $checkoutSession = $stripe->checkout->sessions->retrieve(
-  'id' => 'cs_test_123',
+  'cs_test_123',
   [
     'expand' => ['line_items'],
   ]
