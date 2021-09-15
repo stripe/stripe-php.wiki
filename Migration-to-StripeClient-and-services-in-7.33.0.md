@@ -42,6 +42,13 @@ $checkoutSession = \Stripe\Checkout\Session::create([
     ],
   ],
 ]);
+
+// Retrieve a Checkout Session and expand line_items
+// Note the first array having the id as a key which was hard to figure out
+$checkoutSession = \Stripe\Checkout\Session::retrieve([
+  'id' => 'cs_test_123',
+  'expand' => ['line_items'],
+]);
 ```
 
 
@@ -55,20 +62,20 @@ Instead, with the new client/services infrastructure, you can do this:
 $stripe = new \Stripe\StripeClient('sk_test_xxxx');
 
 // Create a coupon
-$stripe->coupons->create([
+$coupon = $stripe->coupons->create([
   'percent_off' => 25,
   'duration' => 'repeating',
   'duration_in_months' => 3,
 ]);
 
 // Confirm a PaymentIntent
-$stripe->paymentIntents->confirm(
+$paymentIntent = $stripe->paymentIntents->confirm(
   'pi_1DeQ7b2eZvKYlo2C5FUypnEA',
   ['payment_method' => 'pm_card_visa']
 );
 
 // Create a Checkout Session
-$stripe->checkout->sessions->create([
+$checkoutSession = $stripe->checkout->sessions->create([
   'success_url' => 'https://example.com/success',
   'cancel_url' => 'https://example.com/cancel',
   'payment_method_types' => ['card'],
@@ -79,4 +86,12 @@ $stripe->checkout->sessions->create([
     ],
   ],
 ]);
+
+// Retrieve a Checkout Session and expand line_items
+$checkoutSession = $stripe->checkout->sessions->retrieve(
+  'id' => 'cs_test_123',
+  [
+    'expand' => ['line_items'],
+  ]
+);
 ```
