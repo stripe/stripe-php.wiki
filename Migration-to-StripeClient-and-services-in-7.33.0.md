@@ -44,7 +44,7 @@ $checkoutSession = \Stripe\Checkout\Session::create([
 ]);
 
 // Retrieve a Checkout Session and expand line_items
-// Note the first array having the id as a key which was hard to figure out
+// Note the first parameter is now an array with id as a key to pass the resource id which was hard to figure out
 $checkoutSession = \Stripe\Checkout\Session::retrieve([
   'id' => 'cs_test_123',
   'expand' => ['line_items'],
