@@ -13,6 +13,9 @@ In the past, your code would look like this
 // Initialize the API key
 \Stripe\Stripe::setApiKey('sk_test_xxx');
 
+// Set a global API version
+\Stripe\Stripe::setApiVersion('2022-08-01');
+
 // Retrieve the customer and then delete it
 $customer = \Stripe\Customer::retrieve('cus_xxx');
 $customer->delete();
@@ -58,8 +61,14 @@ Instead, with the new client/services infrastructure, you can do this:
 
 ```php
 <?php
-// Initialize the API key
+// Initialize a client with just the API key
 $stripe = new \Stripe\StripeClient('sk_test_xxxx');
+
+// Alternatively initialize a client with the API key and API version
+$stripe = new \Stripe\StripeClient([
+  'api_key' => 'sk_test_xxxx',
+  'stripe_version' => '2022-08-01',
+]);
 
 // Create a coupon
 $coupon = $stripe->coupons->create([
