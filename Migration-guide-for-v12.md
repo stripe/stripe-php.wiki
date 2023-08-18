@@ -1,13 +1,13 @@
 # Version pinning
-In stripe-php v11, the library is now "pinned" to Stripe API Version `2023-08-16`. This means, unless you are explicitly specifying an API version, you must modify your Stripe integration to be compatible with `2023-08-16` to upgrade.
+In stripe-php v12, the library is now "pinned" to Stripe API Version `2023-08-16`. This means, unless you are explicitly specifying an API version, you must modify your Stripe integration to be compatible with `2023-08-16` to upgrade.
 
 ## Details
 
 Your API version controls the API behavior you see (for example, what properties you see in responses, what parameters you’re permitted to send in requests, and so on).
 
-Prior to v11, when you did not specify an API version, the library would send requests with *no* `Stripe-Version` header. These requests would then use your [Stripe account's default API version](https://stripe.com/docs/development/dashboard/request-logs#view-your-default-api-version), configurable on the [Stripe Dashboard](https://dashboard.stripe.com/developers).
+Prior to v12, when you did not specify an API version, the library would send requests with *no* `Stripe-Version` header. These requests would then use your [Stripe account's default API version](https://stripe.com/docs/development/dashboard/request-logs#view-your-default-api-version), configurable on the [Stripe Dashboard](https://dashboard.stripe.com/developers).
 
-Starting in v11, stripe-php will *always* send a `Stripe-Version` header, and it will no longer be possible to ask stripe-php to use your account's default version. If you do not specify an API Version when initializing stripe-php, or when making a particular request, stripe-php will use the pinned version (2023-08-16 for stripe-php@11.x.x) as the default.
+Starting in v12, stripe-php will *always* send a `Stripe-Version` header, and it will no longer be possible to ask stripe-php to use your account's default version. If you do not specify an API Version when initializing stripe-php, or when making a particular request, stripe-php will use the pinned version (2023-08-16 for stripe-php@11.x.x) as the default.
 
 ## How to upgrade
 
@@ -41,7 +41,7 @@ To avoid or postpone upgrading API Versions, you can explicitly set an API versi
 
 ### Examples
 
-This request would use your Stripe account's default API Version in stripe-php v10, but it will use `2023-08-16` in v11:
+This request would use your Stripe account's default API Version in stripe-php v10, but it will use `2023-08-16` in v12:
 
 ```php
 // If using StripeClient
@@ -63,7 +63,7 @@ Stripe\Customer::create([
 ]);
 ```
 
-This request would use `2020-08-27` in both v10 and v11:
+This request would use `2020-08-27` in both previous versions and v12:
 
 ```php
 // If using StripeClient
@@ -86,7 +86,7 @@ Stripe\Customer::create([
 ]);
 ```
 
-This request would use `2022-08-01` in both v10 and v11:
+This request would use `2022-08-01` in both previous version and v12:
 
 ```php
 // If using StripeClient
