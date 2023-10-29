@@ -31,12 +31,12 @@ To avoid or postpone upgrading API Versions, you can explicitly set an API versi
 - $stripe = new \Stripe\StripeClient('sk_test_xyz');
 + $stripe = new \Stripe\StripeClient([
 +   'api_key' => 'sk_test_xyz',
-    'stripe_version' => '2020-08-27',
++   'stripe_version' => '2020-08-27',
 + ]);
 
   // if using the global client
-  Stripe.apiKey = "sk_test_xyz";
-+ Stripe::setApiVersion('2020-08-27');
+\Stripe\Stripe::setApiKey('sk_test_xyz');
++ \Stripe\Stripe::setApiVersion('2020-08-27');
 ```
 
 ### Examples
@@ -55,9 +55,9 @@ $stripe->customers->create([
 ]);
 
 // If using the global client
-Stripe::setApiKey('sk_test_xyz');
+\Stripe\Stripe::setApiKey('sk_test_xyz');
 
-Stripe\Customer::create([
+\Stripe\Customer::create([
   'name' => 'Jenny Rosen',
   'email' => 'jenny.rosen@example.com'
 ]);
@@ -78,9 +78,9 @@ $stripe->customers->create([
 ]);
 
 // If using the global client
-Stripe::setApiKey('sk_test_xyz');
+\Stripe\Stripe::setApiKey('sk_test_xyz');
 
-Stripe\Customer::create([
+\Stripe\Customer::create([
   'name' => 'Jenny Rosen',
   'email' => 'jenny.rosen@example.com'
 ]);
@@ -97,15 +97,21 @@ $stripe = new \Stripe\StripeClient([
 $stripe->customers->create([
   'name' => 'Jenny Rosen',
   'email' => 'jenny.rosen@example.com'
-], ['stripe_version' => '2022-08-01']);
+],
+[
+  'stripe_version' => '2022-08-01',
+]);
 
 // If using the global client
-Stripe::setApiKey('sk_test_xyz');
+\Stripe\Stripe::setApiKey('sk_test_xyz');
 
-Stripe\Customer::create([
+\Stripe\Customer::create([
   'name' => 'Jenny Rosen',
   'email' => 'jenny.rosen@example.com'
-], ['stripe_version' => '2022-08-01']);
+],
+[
+  'stripe_version' => '2022-08-01',
+]);
 ```
 
 ## Rationale
