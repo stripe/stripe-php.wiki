@@ -1,6 +1,7 @@
 Welcome to the stripe-php wiki!
 
 ### Migration guides 
+* [Migration guide for v12](wiki/Migration-guide-for-v13)  
 * [Migration guide for v12](wiki/Migration-guide-for-v12)  
 * [Migration guide for v11](wiki/Migration-guide-for-v11)  
 * [Migration guide for v10](wiki/Migration-guide-for-v10)  
