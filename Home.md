@@ -13,7 +13,7 @@ Major version | API Version | Changelog
 13 | 2023-10-16 | [Changelog for v13](https://github.com/stripe/stripe-php/blob/master/CHANGELOG.md#1300---2023-10-16)
 12 | 2023-08-16 | [Migration guide for v12](https://github.com/stripe/stripe-php/wiki/Migration-guide-for-v12)
 
-Below are the changelog/migration guides for previous major versions of the stripe-php SDK
+Below are the changelog/migration guides for previous major versions of the stripe-php SDK where your default API version would be used unless you passed a specific API version yourself.
 
 Major version | Changelog
 ------|-----
