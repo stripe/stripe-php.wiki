@@ -1,5 +1,7 @@
 Starting with 7.33.0 of the library, we released a new `StripeClient` class which lets you interact with the API without using static methods or having to retrieve a resource before deleting it for example.
 
+While there are no plans yet to completely remove the previous resource-based call pattern, it will be deprecated soon and new API endpoints will be supported only in the new pattern. We strongly recommend migrating to the new service-based pattern as you begin to use new APIs. This will help you avoid mixing the two patterns in your integration, which can lead to confusion as you maintain your code.
+
 #### Table of Contents  
 - [Legacy approach](#legacy-approach)
 - [Client and services](#client-and-services)
