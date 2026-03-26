@@ -2,7 +2,7 @@ This version uses API version `2026-03-25.dahlia`. If the format of this API ver
 
 Please review our API changelog for `2026-03-25.dahlia` to understand all the breaking changes to the Stripe API, the reasons behind them and potential alternatives.
 
-The PHP SDK specific [changelog for v20](https://github.com/stripe/stripe-php/blob/master/CHANGELOG.md) has the corresponding changes in the SDKs as well as SDK specific breaking changes.
+The PHP SDK specific [changelog for v20](https://github.com/stripe/stripe-php/blob/master/CHANGELOG.md#2000---2026-03-25) has the corresponding changes in the SDKs as well as SDK specific breaking changes.
 
 ## Minimum PHP version raised to 7.2
 
