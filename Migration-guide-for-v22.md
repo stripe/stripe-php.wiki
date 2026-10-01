@@ -2,7 +2,9 @@
 
 This version of the SDK uses API version `2026-09-30.endive`. If the format of this API version looks new to you, see our new [API release process](https://stripe.com/blog/introducing-stripes-new-api-release-process).
 
-Please review our API changelog for `2026-09-30.endive` to understand all the breaking changes to the Stripe API, the reasons behind them and potential alternatives.
+Please review our API changelog for [`2026-09-30.endive`](https://docs.stripe.com/changelog/2026-09-30.endive) to understand all the breaking changes to the Stripe API, the reasons behind them and potential alternatives.
+
+The PHP SDK specific [changelog for v22](https://github.com/stripe/stripe-php/blob/master/CHANGELOG.md#22-0-0) has the corresponding changes in the SDKs as well as SDK specific breaking changes.
 
 
 ## PHP 7.4 is now required
@@ -28,4 +30,3 @@ int|array{gt?: int, gte?: int, lt?: int, lte?: int}
 Update reported arguments to use the fields and value types shown in the method's PHPDoc. If a diagnostic is caused by an imprecisely inferred local variable, add an accurate array-shape annotation to that variable.
 
 No PHP runtime upgrade is required for this change because these types appear only in PHPDoc comments.
-
