@@ -8,6 +8,7 @@ Below is a list of major versions of the stripe-php SDK (from Aug 2023 onwards) 
 
 Major version | API Version | Changelog
 -----|----|-----
+24 | 2026-12-16.endive | [Migration guide for v24](https://github.com/stripe/stripe-php/wiki/Migration-guide-for-v24)
 23 | 2026-10-28.endive | [Migration guide for v23](https://github.com/stripe/stripe-php/wiki/Migration-guide-for-v23)
 22 | 2026-09-30.endive | [Migration guide for v22](https://github.com/stripe/stripe-php/wiki/Migration-guide-for-v22)
 20 | 2026-03-25.dahlia | [Migration guide for v20](https://github.com/stripe/stripe-php/wiki/Migration-guide-for-v20)
