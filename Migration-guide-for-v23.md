@@ -1,5 +1,3 @@
-# Migration guide for v23
-
 This version of the SDK uses API version `2026-10-28.endive`. If the format of this API version looks new to you, see our new [API release process](https://stripe.com/blog/introducing-stripes-new-api-release-process).
 
 ## API keys no longer survive native PHP serialization
